@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Kheistachio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&display=swap" rel="stylesheet" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <main class="book">
+
+    <!-- Cover Depan -->
+    <section class="page cover front" id="coverFront">
+      <div class="content">
+        <h1>i love you so matcha 🍵💚</h1>
+        <p>a little flip of memories, <br/>for the girl who flipped my world upside down <br>in the best way.</p>
+        <button id="openBtn">Buka Buku</button>
+      </div>
+    </section>
+
+    <!-- Halaman 1 -->
+    <section class="page inner" data-index="1">
+      <div class="polaroid-container">
+        <div class="polaroid"><img src="img/11.jpg" alt="Foto 1" /><p>This is the kind of photo that makes my heart speak in all caps.
+        </p></div>
+        <div class="polaroid"><img src="img/22.jpg" alt="Foto 2" /><p>Tbh, I still get butterflies looking at you. Like... everyday.</p></div>
+        <div class="polaroid"><img src="img/33.jpg" alt="Foto 3" /><p>This one? My favorite freeze frame of the universe.</p></div>
+      </div>
+    </section>
+
+    <!-- Halaman 2 -->
+    <section class="page inner" data-index="2">
+      <div class="polaroid-container">
+        <div class="polaroid"><img src="img/44.jpg" alt="Foto 4" /><p>The world gets quieter when you're around, maybe because you're my peace</p></div>
+        <div class="polaroid"><img src="img/55.jpg" alt="Foto 5" /><p>I used to chase sunsets. Now I just look at you.</p></div>
+        <div class="polaroid"><img src="img/66.jpg" alt="Foto 6" /><p>Every version of you is my favorite.</p></div>
+      </div>
+    </section>
+
+    <!-- Halaman 3 -->
+    <section class="page inner" data-index="3">
+      <div class="polaroid-container">
+        <div class="polaroid"><img src="img/77.jpg" alt="Foto 7" /><p>This smile? My daily dose of serotonin.
+        </p></div>
+        <div class="polaroid"><img src="img/88.jpg" alt="Foto 8" /><p>The way you look at me... I still can’t believe I’m yours</p></div>
+        <div class="polaroid"><img src="img/99.jpg" alt="Foto 9" /><p>Tata + sunlight = glow level: over 9000 ☀️✨</p></div>
+      </div>
+    </section>
+
+    <!-- Halaman 4 - Ucapan Ultah -->
+    <section class="page inner" data-index="4">
+      <div class="wish-page">
+        <h2>For my love, on your 21st birthday! 💖🎂🎉</h2>
+        <p>Happy birthday, my dearest Tata. Dari semua hal yang terjadi tahun ini,<br />ayang adalah hadiah terbaik dalam hidup aku.</p>
+        <p>Maaf yaa sayangku aku belum bisa kasih banyak...<br />Tapi dari hati yang paling dalam aku kasih cintaku yang paling tulus 🤍</p>
+        <p>Ini cuma surprise kecil, hadiahnya nyusul yaa hehe.<br />Aku sayang ayang, dan aku bersyukur setiap hari karena ayang<br /><p>Let’s grow together, laugh louder, love deeper.</p><br />Selamat ulang tahun, my love <br />Kamu pantas dapet semua hal indah di dunia ini<strong>— Love, Rei 😽🤓</strong></p>
+      </div>
+    </section>
+
+    <!-- Cover Belakang -->
+    <section class="page cover back" id="coverBack">
+      <div class="content">
+        <h2>Terima kasih udah membuka setiap halamannya 📖</h2>
+        <p>Semoga ini bisa jadi kenangan manis buat kamu... 💌</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Navigasi -->
+  <nav class="navigation">
+    <button id="prevBtn">&#8592; Back</button>
+    <button id="nextBtn">Next &#8594;</button>
+  </nav>
+
+  <!-- Audio Player Floating Popup -->
+  <div class="audio-popup" id="audioPopup">
+    <img src="img/cover.jpg" class="album-art" alt="Cover Album" />
+    <div class="controls">
+      <span id="songTitle">Judul Lagu</span>
+      <audio id="audioPlayer" loop>
+        <source src="music/HIVI! - Kereta Kencan.mp3" type="audio/mpeg" />
+      </audio>
+      <button id="playPauseBtn">⏯</button>
+    </div>
+  </div>
+
+  <!-- GSAP Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
